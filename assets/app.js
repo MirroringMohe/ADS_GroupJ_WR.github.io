@@ -3,6 +3,12 @@
 (function () {
   "use strict";
 
+  // Open the report at its homepage unless a section anchor was requested.
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  window.addEventListener("pageshow", function () {
+    if (!window.location.hash) window.scrollTo(0, 0);
+  });
+
   // 1. Highlight the table-of-contents link for the section in view.
   var links = Array.prototype.slice.call(document.querySelectorAll(".toc a[href^='#']"));
   var sections = links
