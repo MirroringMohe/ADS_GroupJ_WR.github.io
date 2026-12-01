@@ -3,10 +3,14 @@
 (function () {
   "use strict";
 
-  // Open the report at its homepage unless a section anchor was requested.
+  // Open each full page load at the homepage, even if the browser retained an old section hash.
   if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (window.location.hash) {
+    history.replaceState(null, document.title, window.location.pathname + window.location.search);
+  }
   window.addEventListener("pageshow", function () {
-    if (!window.location.hash) window.scrollTo(0, 0);
+    window.scrollTo(0, 0);
+    window.setTimeout(function () { window.scrollTo(0, 0); }, 0);
   });
 
   // 1. Highlight the table-of-contents link for the section in view.

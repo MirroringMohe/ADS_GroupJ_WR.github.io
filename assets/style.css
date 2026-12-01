@@ -709,3 +709,9 @@ summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
   .experience-findings > .finding-aside p:last-child { grid-column: 1; grid-row: auto; }
   .rq4-answer { grid-template-columns: 1fr; gap: .65rem; }
 }
+
+.contributor-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.contributor-grid article { padding: 1.2rem 1.35rem; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--teal); box-shadow: var(--shadow); }
+.contributor-grid .card-kicker { margin: 0 0 .5rem; color: var(--teal); font-size: .74rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.contributor-grid article p:last-child { margin: 0; color: var(--ink); }
+@media (max-width: 620px) { .contributor-grid { grid-template-columns: 1fr; } }
