@@ -2,7 +2,7 @@
 
 This repository hosts the single-page report for the LibAI evaluation project.
 
-<a href＝"https://mirroringmohe.github.io/ADS_GroupJ_WR.github.io/ADS401_GroupJ_Report.html"> Web Report Quick Link </a>
+<a href＝"https://mirroringmohe.github.io/ADS_GroupJ_WR.github.io/ADS401_GroupJ_Report.html"> Web Report Quick Link</a>
 
 ## Report status
 
