@@ -59,8 +59,6 @@ button,
 input,
 select {
   font: inherit;
-  border-left: 2px solid black;
-  border-top: 1px dashed gray;
 }
 
 button,
