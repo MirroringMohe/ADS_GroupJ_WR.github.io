@@ -2,6 +2,8 @@
 
 This repository hosts the single-page report for the LibAI evaluation project.
 
+<a href＝"https://mirroringmohe.github.io/ADS_GroupJ_WR.github.io/ADS401_GroupJ_Report.html"> Web Report Quick Link </a>
+
 ## Report status
 
 - Survey: 107 eligible XJTLU postgraduate responses from 124 raw submissions.
